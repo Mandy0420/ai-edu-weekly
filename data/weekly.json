@@ -1,5 +1,162 @@
 [
   {
+    "week": "2026-W47",
+    "date_range": "2026-11-16 ~ 2026-11-22",
+    "generated_at": "2026-11-16",
+    "items": [
+      {
+        "name": "Show HN: Scatter – better way to learn new things with AI",
+        "url": "https://www.scatter.study/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Show HN: Scatter – better way to learn new things with AI",
+        "why_it_matters": "Hacker News 热度：2 分 · 2 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50497647"
+      },
+      {
+        "name": "Show HN: LessonFolk – Learn AI from an AI tutor, through MCP (open source)",
+        "url": "https://lessonfolk.com/?utm_source=hackernews&utm_medium=community&utm_campaign=show-hn",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: LessonFolk – Learn AI from an AI tutor, through MCP (open source)",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50470315"
+      },
+      {
+        "name": "Show HN: A free course from engineer to AI engineer, one Git tag per episode",
+        "url": "https://github.com/AiFirstDevelopment/engineer-to-ai-engineer",
+        "country": "",
+        "category": "课程 / 内容",
+        "one_liner": "Show HN: A free course from engineer to AI engineer, one Git tag per episode",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50466649"
+      },
+      {
+        "name": "DenisSergeevitch/ex-ussr-kinship-research",
+        "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+        "why_it_matters": "GitHub · ⭐ 2546",
+        "source": "GitHub",
+        "source_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
+      },
+      {
+        "name": "Spiik",
+        "url": "https://www.producthunt.com/products/spiik",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "AI note taker for meetings & lectures. No bot on your calls.\n          \n          \n            Discussion\n            |\n            Link",
+        "why_it_matters": "Product Hunt 当日新品",
+        "source": "Product Hunt",
+        "source_url": "https://www.producthunt.com/products/spiik"
+      },
+      {
+        "name": "Executive (C-Level) Decision Making Under Uncertainty with Large Language Models",
+        "url": "https://news.ycombinator.com/item?id=50391784",
+        "country": "",
+        "category": "语言学习",
+        "one_liner": "Executive (C-Level) Decision Making Under Uncertainty with Large Language Models",
+        "why_it_matters": "Hacker News 热度：5 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50391784"
+      },
+      {
+        "name": "Teaching AI to build scientific models",
+        "url": "https://www.anthropic.com/research/teaching-ai-to-build-scientific-models",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Teaching AI to build scientific models",
+        "why_it_matters": "Hacker News 热度：4 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50398727"
+      },
+      {
+        "name": "Microsoft patent: turning idle gaming GPUs into paid AI training hardware",
+        "url": "https://videocardz.com/newz/microsoft-could-pay-gamers-for-using-spare-gpu-capacity-to-train-ai",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Microsoft patent: turning idle gaming GPUs into paid AI training hardware",
+        "why_it_matters": "Hacker News 热度：4 分 · 3 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50435601"
+      },
+      {
+        "name": "Only today free language learning App with AI",
+        "url": "https://apps.apple.com/fr/app/habla-learn-spanish-fast/id6783860670",
+        "country": "",
+        "category": "语言学习",
+        "one_liner": "Only today free language learning App with AI",
+        "why_it_matters": "Hacker News 热度：2 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50393528"
+      },
+      {
+        "name": "Aaronson-Ambainis Conjecture proved (By AI, of course)",
+        "url": "https://scottaaronson.blog/?p=10295",
+        "country": "",
+        "category": "课程 / 内容",
+        "one_liner": "Aaronson-Ambainis Conjecture proved (By AI, of course)",
+        "why_it_matters": "Hacker News 热度：2 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50425945"
+      },
+      {
+        "name": "Skrongle Mini, a self hosted AI course generator and learning app on R. pi zero",
+        "url": "https://github.com/alexbeeken/skrongle-mini",
+        "country": "",
+        "category": "课程 / 内容",
+        "one_liner": "Skrongle Mini, a self hosted AI course generator and learning app on R. pi zero",
+        "why_it_matters": "Hacker News 热度：1 分 · 2 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50409456"
+      },
+      {
+        "name": "Learning shaders when AI can write them for you",
+        "url": "https://shader-learn.vercel.app/en",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Learning shaders when AI can write them for you",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50469293"
+      },
+      {
+        "name": "Adaptive Routing: Learning which model to trust",
+        "url": "https://sov.solibra.ai/blog/adaptive-routing/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Adaptive Routing: Learning which model to trust",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50476517"
+      },
+      {
+        "name": "AI scraper bots are swarming university library sites. Anyone running edtech platforms seeing the same?",
+        "url": "https://www.reddit.com/r/edtech/comments/1xwq7d9/ai_scraper_bots_are_swarming_university_library/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "AI scraper bots are swarming university library sites. Anyone running edtech platforms seeing the same?",
+        "why_it_matters": "Reddit r/edtech",
+        "source": "Reddit",
+        "source_url": "https://www.reddit.com/r/edtech/comments/1xwq7d9/ai_scraper_bots_are_swarming_university_library/"
+      },
+      {
+        "name": "Introducing r/AIStudentLearning! Here's what we're all about 👉",
+        "url": "https://www.reddit.com/r/edtech/comments/1xvii5k/introducing_raistudentlearning_heres_what_were/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Introducing r/AIStudentLearning! Here's what we're all about 👉",
+        "why_it_matters": "Reddit r/edtech",
+        "source": "Reddit",
+        "source_url": "https://www.reddit.com/r/edtech/comments/1xvii5k/introducing_raistudentlearning_heres_what_were/"
+      }
+    ]
+  },
+  {
     "week": "2026-W46",
     "date_range": "2026-11-09 ~ 2026-11-15",
     "generated_at": "2026-11-09",
