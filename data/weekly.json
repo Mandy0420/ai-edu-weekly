@@ -1,5 +1,92 @@
 [
   {
+    "week": "2026-W48",
+    "date_range": "2026-11-23 ~ 2026-11-29",
+    "generated_at": "2026-11-23",
+    "items": [
+      {
+        "name": "Show HN: A free interactive course on AI agent governance",
+        "url": "https://studio.sinapsdata.com.br",
+        "country": "巴西",
+        "category": "课程 / 内容",
+        "one_liner": "Show HN: A free interactive course on AI agent governance",
+        "why_it_matters": "Hacker News 热度：12 分 · 8 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50526527"
+      },
+      {
+        "name": "Show HN: Scatter – better way to learn new things with AI",
+        "url": "https://www.scatter.study/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Show HN: Scatter – better way to learn new things with AI",
+        "why_it_matters": "Hacker News 热度：3 分 · 2 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50497647"
+      },
+      {
+        "name": "ersinkoc/phonebox",
+        "url": "https://github.com/ersinkoc/phonebox",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "why_it_matters": "GitHub · ⭐ 5199",
+        "source": "GitHub",
+        "source_url": "https://github.com/ersinkoc/phonebox"
+      },
+      {
+        "name": "DenisSergeevitch/ex-ussr-kinship-research",
+        "url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Evidence-first genealogy skill for AI agents (Codex, Claude Code): church books, civil, military, deportation and repression records across the former USSR. Replies in your language.",
+        "why_it_matters": "GitHub · ⭐ 2738",
+        "source": "GitHub",
+        "source_url": "https://github.com/DenisSergeevitch/ex-ussr-kinship-research"
+      },
+      {
+        "name": "Gauth Personal Study Agent",
+        "url": "https://www.producthunt.com/products/gauth-ai-course",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "An AI study agent that remembers where you struggle\n          \n          \n            Discussion\n            |\n            Link",
+        "why_it_matters": "Product Hunt 当日新品",
+        "source": "Product Hunt",
+        "source_url": "https://www.producthunt.com/products/gauth-ai-course"
+      },
+      {
+        "name": "Madras School System and AI Learning Share Similarity",
+        "url": "https://news.ycombinator.com/item?id=50556148",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Madras School System and AI Learning Share Similarity",
+        "why_it_matters": "Hacker News 热度：2 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50556148"
+      },
+      {
+        "name": "Emet: Code checking AI. Not another model grading the answer",
+        "url": "https://emet.so/platform",
+        "country": "",
+        "category": "作业 / 批改 / 测评",
+        "one_liner": "Emet: Code checking AI. Not another model grading the answer",
+        "why_it_matters": "Hacker News 热度：2 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50532373"
+      },
+      {
+        "name": "Teaching PacketSnitch to Use Its Own Documentation: Build a Small AI Tool Router",
+        "url": "https://packetsnitch.com/blog/teaching-packetsnitch-to-use-its-own-documentation-building-a-small-ai-tool-router/",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Teaching PacketSnitch to Use Its Own Documentation: Build a Small AI Tool Router",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50566295"
+      }
+    ]
+  },
+  {
     "week": "2026-W47",
     "date_range": "2026-11-16 ~ 2026-11-22",
     "generated_at": "2026-11-16",
