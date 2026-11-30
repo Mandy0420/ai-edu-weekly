@@ -1,5 +1,72 @@
 [
   {
+    "week": "2026-W49",
+    "date_range": "2026-11-30 ~ 2026-12-06",
+    "generated_at": "2026-11-30",
+    "items": [
+      {
+        "name": "Show HN: AshuTeacher – Free AI tutor, voice blackboard and thesis studio",
+        "url": "https://ashuteacher.vercel.app",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: AshuTeacher – Free AI tutor, voice blackboard and thesis studio",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50662700"
+      },
+      {
+        "name": "Show HN: Scolast – AI tutor for autodidacts inspired by Bloom's 2 sigma problem",
+        "url": "https://scolast.com",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: Scolast – AI tutor for autodidacts inspired by Bloom's 2 sigma problem",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50661473"
+      },
+      {
+        "name": "ersinkoc/phonebox",
+        "url": "https://github.com/ersinkoc/phonebox",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Turn an old Android phone into a customizable desk panel and touch control deck for Windows, Linux and macOS. 124 widgets and 30 templates for system stats, AI coding, media and automation, in 13 languages. USB or paired Wi-Fi. No cloud required.",
+        "why_it_matters": "GitHub · ⭐ 9150",
+        "source": "GitHub",
+        "source_url": "https://github.com/ersinkoc/phonebox"
+      },
+      {
+        "name": "T-Scriptor for iPhone & iPad",
+        "url": "https://www.producthunt.com/products/t-scriptor",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Free on-device lecture notes, Pencil sync & your own AI\n          \n          \n            Discussion\n            |\n            Link",
+        "why_it_matters": "Product Hunt 当日新品",
+        "source": "Product Hunt",
+        "source_url": "https://www.producthunt.com/products/t-scriptor"
+      },
+      {
+        "name": "mellow",
+        "url": "https://www.producthunt.com/products/mellow-9",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Call AI friends and practice speaking 8 languages\n          \n          \n            Discussion\n            |\n            Link",
+        "why_it_matters": "Product Hunt 当日新品",
+        "source": "Product Hunt",
+        "source_url": "https://www.producthunt.com/products/mellow-9"
+      },
+      {
+        "name": "Ask HN: Least cringe AI for natural language?",
+        "url": "https://news.ycombinator.com/item?id=50634900",
+        "country": "",
+        "category": "语言学习",
+        "one_liner": "Ask HN: Least cringe AI for natural language?",
+        "why_it_matters": "Hacker News 热度：3 分 · 4 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50634900"
+      }
+    ]
+  },
+  {
     "week": "2026-W48",
     "date_range": "2026-11-23 ~ 2026-11-29",
     "generated_at": "2026-11-23",
