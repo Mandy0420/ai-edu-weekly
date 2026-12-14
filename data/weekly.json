@@ -1,5 +1,112 @@
 [
   {
+    "week": "2026-W51",
+    "date_range": "2026-12-14 ~ 2026-12-20",
+    "generated_at": "2026-12-14",
+    "items": [
+      {
+        "name": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+        "url": "https://github.com/nichochar/ari",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: Study with a pen and paper, using AI as a tutor and grader",
+        "why_it_matters": "Hacker News 热度：9 分 · 3 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50778562"
+      },
+      {
+        "name": "Show HN: Rili – Practice speaking English by calling an AI tutor",
+        "url": "https://yofluent.com",
+        "country": "",
+        "category": "语言学习",
+        "one_liner": "Show HN: Rili – Practice speaking English by calling an AI tutor",
+        "why_it_matters": "Hacker News 热度：6 分 · 3 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50782857"
+      },
+      {
+        "name": "Show HN: Private email drafting aid that runs a language model in your browser",
+        "url": "https://www.noneuclidianspace.com/posts/introducing-draftflow/",
+        "country": "",
+        "category": "语言学习",
+        "one_liner": "Show HN: Private email drafting aid that runs a language model in your browser",
+        "why_it_matters": "Hacker News 热度：2 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50866433"
+      },
+      {
+        "name": "Show HN: Kyper – Logic puzzles with proven answers and an AI tutor",
+        "url": "https://playkyper.com/get",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: Kyper – Logic puzzles with proven answers and an AI tutor",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50765229"
+      },
+      {
+        "name": "Show HN: Cactorial, a Mac app that lets your AI agent make video tutorials",
+        "url": "https://cactorial.com/",
+        "country": "",
+        "category": "AI 助教",
+        "one_liner": "Show HN: Cactorial, a Mac app that lets your AI agent make video tutorials",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50838036"
+      },
+      {
+        "name": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+        "url": "https://github.com/luiscleto/opsimath",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Show HN: Opsimath – A herdr-based education tool for AI-assisted learning",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50865071"
+      },
+      {
+        "name": "Ask HN: Technical books for learning AI?",
+        "url": "https://news.ycombinator.com/item?id=50854831",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Ask HN: Technical books for learning AI?",
+        "why_it_matters": "Hacker News 热度：370 分 · 156 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50854831"
+      },
+      {
+        "name": "Learn Über Claudish – Advent of AI Slop",
+        "url": "https://nablaone.github.io/advent-of-slop-08-learning-languages/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Learn Über Claudish – Advent of AI Slop",
+        "why_it_matters": "Hacker News 热度：2 分 · 1 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50853431"
+      },
+      {
+        "name": "AI Engineering Learning Resources",
+        "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "AI Engineering Learning Resources",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50818915"
+      },
+      {
+        "name": "Can AI make discoveries in machine learning?",
+        "url": "https://fantastic-ml.com/",
+        "country": "",
+        "category": "AI + 教育",
+        "one_liner": "Can AI make discoveries in machine learning?",
+        "why_it_matters": "Hacker News 热度：1 分 · 0 评论",
+        "source": "Hacker News",
+        "source_url": "https://news.ycombinator.com/item?id=50798267"
+      }
+    ]
+  },
+  {
     "week": "2026-W50",
     "date_range": "2026-12-07 ~ 2026-12-13",
     "generated_at": "2026-12-07",
